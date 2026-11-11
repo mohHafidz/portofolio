@@ -14,17 +14,18 @@ const items = [img1, img2, img4, img5, img6, img7, img8, img9, img11];
 function Skill() {
 
     const skills = [
-        "Flutter",
-        "Dart",
-        "State Management (GetX, Provider)",
-        "MVVM Architecture",
-        "REST API Integration",
-        "Firebase (Authentication & Firestore)",
-        "UI Implementation (Figma to Flutter)",
-        "Git & Version Control",
-        "Android Development Fundamentals",
-        // "React",
-        // "Tailwind CSS"
+        "Flutter & Dart",
+        "Kotlin & Android SDK",
+        "Riverpod, GetX & BLoC",
+        "Clean Architecture (MVVM)",
+        "Python & Pandas",
+        "SQL & Power BI",
+        "Apache PySpark & Hadoop",
+        "Neo4j Graph Analytics",
+        "PyTorch & Machine Learning",
+        "Firebase & Express.js APIs",
+        "Google Gemini AI Integration",
+        "Git, CI/CD & Figma UI/UX",
     ]
 
 

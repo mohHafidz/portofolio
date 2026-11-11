@@ -296,7 +296,7 @@ function Proyect() {
                 </h2>
 
                 <p className="text-sm md:text-base font-light text-white/80 leading-relaxed">
-                    Exploring the intersection of mobile development and user experience by building cross-platform applications with Flutter, focusing on responsive interfaces, smooth performance, and seamless system integration to deliver impactful digital solutions.
+                    A curated collection of cross-platform mobile applications, enterprise workflow systems, and Big Data & Machine Learning solutions built with Flutter, Kotlin, Python, PySpark, Power BI, and AI integrations.
                 </p>
             </div>
             <div className="flex flex-wrap gap-3 mb-8">
