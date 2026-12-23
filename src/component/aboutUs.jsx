@@ -7,6 +7,7 @@ import {
   Users,
   Smartphone,
   Rocket,
+  ShieldCheck,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
@@ -46,10 +47,16 @@ const items = [
     icon: Smartphone,
   },
   {
-    year: "Present",
+    year: "Nov 2025–Present",
     title: "M.Sc. Computer Science (MTI)",
     desc: "BINUS University (Nov 2025 – Jan 2027 Exp.) · GPA 3.83/4.00 · Big Data, ML & BI Analytics",
     icon: GraduationCap,
+  },
+  {
+    year: "Dec 2026–Present",
+    title: "IT Risk Intern",
+    desc: "PT Bank Syariah Indonesia Tbk (BSI) · Kantor Pusat · IT Risk Assessment, Monitoring & Reporting",
+    icon: ShieldCheck,
   },
 ];
 
@@ -537,7 +544,7 @@ function AboutUs() {
             {/* Container Timeline: Vertikal di Mobile, Horizontal di Desktop */}
             <div
               ref={trackRef}
-              className="relative w-full md:min-w-[1380px] mx-auto max-w-[90rem] md:h-[450px] md:px-8 flex flex-col md:flex-row items-start md:items-center"
+              className="relative w-full md:min-w-[1610px] mx-auto md:h-[450px] md:px-8 flex flex-col md:flex-row items-start md:items-center"
             >
               {/* Garis Dasar (Background) */}
               <div className="absolute left-4 md:left-0 md:top-1/2 w-[2px] md:w-full h-full md:h-[2px] bg-white/10 md:-translate-y-1/2" />
@@ -548,7 +555,7 @@ function AboutUs() {
                 className="absolute left-4 md:left-0 md:top-1/2 w-[2px] md:w-0 h-0 md:h-[2px] bg-gradient-to-b md:bg-gradient-to-r from-blue-400 to-purple-500 shadow-[0_0_15px_rgba(96,165,250,0.7)] md:-translate-y-1/2 z-10"
               />
 
-              <ul className="w-full flex flex-col md:grid md:grid-cols-6 h-full relative z-20 gap-12 md:gap-0">
+              <ul className="w-full flex flex-col md:grid md:grid-cols-7 h-full relative z-20 gap-12 md:gap-0">
                 {items.map((item, index) => {
                   const isEven = index % 2 === 0;
 
